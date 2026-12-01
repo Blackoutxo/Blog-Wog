@@ -14,6 +14,8 @@
     --global-outline: black;
     --global-background: white;
     --global-shadow: black;
+
+    --nav-shadow: rgb(73, 95, 167);
 }
 
 :root.dark {
@@ -181,17 +183,36 @@ nav.close {
 
 .nav-grid {
     position: absolute;
-    left: 0;
+    left: 16%;
     top: 0;
 
+    width: 0;
+    height: 100%;
+
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20vw;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50vw;
 
     align-items: center;
+
+    font-weight: 600;
+    font-size: 1.5vw;
+
+    transition: opacity 0.1s ease-in-out, display 0.3s allow-discrete;
+}
+
+.nav-grid.vanish {
+    opacity: 0;
+    display: none;
 }
 
 .nav-header {
+    position: absolute;
+    top: 3%;
+    left: 41%;
+
+    width: 15%;
+
     font-weight: 800;
     font-size: 3vw;
 
@@ -203,6 +224,22 @@ nav.close {
 .nav-header.vanish {
     opacity: 0;
     display: none;
+}
+
+.home-nav {
+    padding: 0 0.3vw;
+    background: transparent;
+
+    transition: 0.3s ease-in-out;
+}
+
+.home-nav:hover {
+    outline: 0.15vw solid var(--global-outline);
+}
+
+.home-nav:hover::after {
+    content: "";
+    
 }
 
 /* Blog posts */
