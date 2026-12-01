@@ -22,10 +22,11 @@
             <span class="material-symbols-outlined vanish" class:vanish={open}>menu</span>
         </button>
 
-        <div class="nav-grid">
-            <div class="home">Home</div>
-            <div class="nav-header" class:vanish={!open}>Blog Wog</div>
-            <div class="post">Post</div>
+        <div class="nav-header" class:vanish={!open}>Blog Wog</div>
+
+        <div class="nav-grid" class:vanish={!open}>
+            <div class="home-nav">Home</div>
+            <div class="post-nav">Post</div>
         </div>    
     </nav>
 
