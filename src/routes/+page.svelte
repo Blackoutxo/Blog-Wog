@@ -1,6 +1,7 @@
 <script>
     let open = $state(true);
     let busy = false;
+    let dark = $state(true);
 
     function toggle() {
         if (busy) return;
@@ -10,6 +11,15 @@
         setTimeout(() => {
             busy = false;
         }, 1500);
+    }
+
+    function applyTheme() {
+        document.documentElement.classList.toggle('dark', dark);
+    }
+
+    function toggleTheme() {
+        dark = !dark;
+        applyTheme();
     }
 
 </script>
@@ -22,11 +32,18 @@
             <span class="material-symbols-outlined vanish" class:vanish={open}>menu</span>
         </button>
 
-        <div class="nav-header" class:vanish={!open}>Blog Wog</div>
+        <button class="nav-header" class:vanish={!open} aria-label="Toggle theme" onclick={toggleTheme}>Blog Wog</button>
 
-        <div class="nav-grid" class:vanish={!open}>
-            <div class="home-nav">Home</div>
-            <div class="post-nav">Post</div>
+        <div class="nav-links" class:vanish={!open}>
+             <a href="" class="nav-home"> 
+                HOME
+                <span class="link-overlay"></span>
+             </a>
+
+             <a href="" class="nav-post">
+                POST
+                <span class="link-overlay"></span>   
+            </a>
         </div>    
     </nav>
 
