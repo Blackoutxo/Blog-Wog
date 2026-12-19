@@ -40,7 +40,7 @@
                 <span class="link-overlay"></span>
              </a>
 
-             <a href="" class="nav-post">
+             <a href="/post" class="nav-post">
                 POST
                 <span class="link-overlay"></span>   
             </a>
@@ -49,6 +49,8 @@
 
     <!---Posts--->
    <div class="block">
-      
+        <div>
+
+        </div>
    </div>
 </main>
