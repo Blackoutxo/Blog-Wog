@@ -339,3 +339,42 @@ nav.close {
 
     transition: 0.2s ease-in-out;
 }
+
+/* Title */
+.post-title-label {
+    position: absolute;
+    top: 5%;
+    left: 10%;
+
+    font-weight: 800;
+    color: var(--txt-white);
+}
+
+.post-title {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+}
+
+/* Message */
+.post-message-label {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+
+    font-weight: 800;
+    color: var(--txt-white);
+}
+
+.post-message {
+    position: absolute;
+    top: 25%;
+    left: 10%;
+}
+
+/* Upload button */
+.post-upload {
+    position: absolute;
+    top: 90%;
+    left: 90%;
+}
