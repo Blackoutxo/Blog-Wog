@@ -19,6 +19,9 @@
 
     --nav-box: rgb(103, 89, 224);
     --nav-box-outline: rgb(0, 0, 0);
+
+    --post-box-bg:  rgba(27, 174, 211, 0.822);
+    --post-box-shadow: black;
 }
 
 :root.dark {
@@ -32,6 +35,9 @@
 
     --nav-box: rgb(44, 209, 71);
     --nav-box-outline: rgb(171, 10, 211);
+
+    --post-box-bg:  rgb(216, 230, 25);
+    --post-box-shadow: rgb(17, 145, 177);
 }
 
 body {
@@ -331,8 +337,14 @@ nav.close {
     top: 15%;
     left: 10%;
 
-    width: 80%;
+    width: 78%;
     height: 70%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 2%;
 
     outline: 0.28vw solid var(--global-outline);
     box-shadow: 0.5vw 0.5vw 0 0 var(--global-shadow);
@@ -340,36 +352,42 @@ nav.close {
     transition: 0.2s ease-in-out;
 }
 
-/* Title */
-.post-title-label {
-    position: absolute;
-    top: 5%;
-    left: 10%;
+label { font-weight: 800; margin-top: 0.75rem; }
 
-    font-weight: 800;
-    color: var(--txt-white);
+input, textarea {
+    font: inherit;
+	padding: 0.75vw;
+	border: 0.15vw solid var(--global-outline);
+	background: var(--global-background);
+	color: var(--text-color);    
+
+    transition: 0.2s ease-in-out;
 }
 
-.post-title {
-    position: absolute;
-    top: 10%;
-    left: 10%;
+/* Input title */
+input {
+    width: 60%;
 }
 
-/* Message */
-.post-message-label {
-    position: absolute;
-    top: 20%;
-    left: 10%;
+input:focus {
+    background-color: var(--post-box-bg);
+    box-shadow: 0.4vw 0.4vw 0 0 var(--post-box-shadow);
 
-    font-weight: 800;
-    color: var(--txt-white);
+    transition: 0.2s ease-in-out;
 }
 
-.post-message {
-    position: absolute;
-    top: 25%;
-    left: 10%;
+/* Text area*/
+textarea {
+    width: 60%;
+    height: 40%;
+
+    resize: vertical;
+}
+
+textarea:focus {
+    background-color: var(--post-box-bg);
+    box-shadow: 0.4vw 0.4vw 0 0 var(--post-box-shadow);
+
 }
 
 /* Upload button */
